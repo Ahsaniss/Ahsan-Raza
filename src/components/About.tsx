@@ -6,7 +6,8 @@ const About = () => {
     "JavaScript (ES6+)", "TypeScript", "Python", "C#",
     "React.js", "Node.js", "Express.js", "React Native",
     "MongoDB", "Firebase", "HTML5", "CSS3",
-    "Git", "REST APIs", "GraphQL", "Machine Learning"
+    "Git", "REST APIs", "GraphQL", "Machine Learning",
+    "AI Benchmarking", "RL Environments", "Independent Verifiers", "Test Oracles"
   ];
 
   return (
@@ -24,10 +25,18 @@ const About = () => {
 
             <div className="space-y-4 text-muted-foreground leading-relaxed">
               <p>
-                I'm <span className="text-primary font-semibold">Ahsan Raza</span>, currently pursuing a BSc in 
-                <span className="text-primary"> Software Engineering</span> at Government College University Faisalabad.
+                I'm <span className="text-primary font-semibold">Ahsan Raza</span>, a Junior Software Engineer at
+                <span className="text-primary"> Deaimer</span> and a <span className="text-primary">Software Engineering</span> graduate
+                of Government College University Faisalabad.
               </p>
-              
+
+              <p>
+                My main work is <span className="text-primary">AI-agent evaluation and benchmarking</span>. I develop
+                reproducible coding-agent evaluation tasks and <span className="text-primary">reinforcement learning environments</span> with
+                reference solutions and automated checks. I design <span className="text-primary">independent verifiers and test oracles</span>, and
+                investigate <span className="text-primary">benchmark validity</span>, software correctness and agent failure modes.
+              </p>
+
               <p>
                 I thrive on transforming ideas into visually stunning and functional digital experiences. 
                 Specializing in <span className="text-primary">front-end development</span>, 
@@ -43,12 +52,6 @@ const About = () => {
                 <span className="text-primary"> machine learning</span> and 
                 <span className="text-primary"> AI chatbot development</span>, I'm committed to 
                 pushing the boundaries of digital possibilities.
-              </p>
-
-              <p>
-                I aim to pursue a PhD in the United States to advance in technology research and innovation, 
-                particularly in the field of <span className="text-primary">Generative AI</span> and 
-                <span className="text-primary"> Machine Learning</span>.
               </p>
             </div>
 
@@ -83,6 +86,10 @@ const About = () => {
               <h3 className="text-xl font-semibold text-primary">Current Focus:</h3>
               <div className="grid grid-cols-1 gap-4">
                 {[
+                  {
+                    title: "AI-Agent Evaluation & Benchmarking",
+                    description: "Reproducible coding-agent tasks, RL environments, independent verifiers and test oracles; studying benchmark validity and agent failure modes"
+                  },
                   {
                     title: "Generative AI",
                     description: "Exploring cutting-edge AI technologies and applications"
