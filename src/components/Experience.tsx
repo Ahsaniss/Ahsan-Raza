@@ -12,11 +12,12 @@ const Experience = () => {
       duration: "Jul 2026 - Present",
       location: "Remote",
       description: [
+        "Benchmarking of AI coding agents: build reproducible software benchmarks and evaluation tasks, and validate that they measure what they claim to",
         "Develop reproducible coding-agent evaluation tasks and reinforcement learning environments with reference solutions and automated checks",
         "Design independent verifiers and test oracles; investigate benchmark validity, software correctness and agent failure modes",
         "Document technical findings on software migration, evaluation integrity and reinforcement learning environment design"
       ],
-      technologies: ["Agent Evaluation", "RL Environments", "Independent Verifiers", "Test Oracles", "Benchmark Validation", "Failure Analysis"]
+      technologies: ["AI Benchmarking", "Agent Evaluation", "Benchmark Validation", "RL Environments", "Independent Verifiers", "Test Oracles", "Failure Analysis"]
     },
     {
       company: "Interware (Pvt.) Ltd.",

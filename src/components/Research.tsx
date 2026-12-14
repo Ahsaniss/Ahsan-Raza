@@ -28,6 +28,10 @@ const articles: { title: string; date: string; href?: string }[] = [
 
 const deaimerWork = [
   {
+    title: "AI benchmarking and benchmark validation",
+    text: "Build reproducible software benchmarks for coding agents and investigate benchmark validity, so that scores reflect real software correctness.",
+  },
+  {
     title: "Coding-agent evaluation tasks and RL environments",
     text: "Develop reproducible coding-agent evaluation tasks and reinforcement learning environments with reference solutions and automated checks.",
   },
@@ -130,7 +134,7 @@ const Research = () => (
             Research Work at Deaimer{" "}
             <span className="text-sm font-normal text-muted-foreground">Jul 2026 – Present</span>
           </h3>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             {deaimerWork.map((w, i) => (
               <Reveal key={w.title} delay={i * 80} className="h-full">
                 <Card className="h-full bg-card/50 border-border/50 hover:bg-card/70 transition-all duration-300">
