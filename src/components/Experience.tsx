@@ -32,7 +32,7 @@ const Experience = () => {
     {
       company: "Freelance Developer",
       position: "Full-Stack Developer & Project Manager",
-      duration: "2022 - Present",
+      duration: "2022 - 2026",
       location: "Remote",
       description: [
         "Led development teams in creating large-scale web and mobile applications using MERN Stack",
@@ -46,10 +46,10 @@ const Experience = () => {
     {
       company: "GCU Faisalabad",
       position: "Software Engineering Student & Research Assistant",
-      duration: "2022-26 - Present",
+      duration: "Oct 2022 - Jul 2026",
       location: "Faisalabad, Pakistan",
       description: [
-        "Pursuing BSc in Software Engineering with focus on AI and Machine Learning",
+        "Completed BS in Software Engineering with focus on AI and Machine Learning",
         "Conducting research in Generative AI and its applications",
         "Teaching assistant for programming fundamentals courses",
         "Leading student development teams in hackathons and coding competitions",
@@ -60,7 +60,7 @@ const Experience = () => {
     {
       company: "Tech Training Institute",
       position: "Software Development Trainer",
-      duration: "2023 - Present",
+      duration: "2023 - 2026",
       location: "Faisalabad, Pakistan",
       description: [
         "Training students and professionals in modern web development technologies",
