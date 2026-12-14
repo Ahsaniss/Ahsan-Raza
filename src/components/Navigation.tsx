@@ -23,8 +23,9 @@ const Navigation = () => {
     { href: "#about", label: "01. About" },
     { href: "#experience", label: "02. Experience" },
     { href: "#projects", label: "03. Projects" },
-    { href: "#skills", label: "04. Skills" },
-    { href: "#contact", label: "05. Contact" },
+    { href: "#research", label: "04. Research" },
+    { href: "#skills", label: "05. Skills" },
+    { href: "#contact", label: "06. Contact" },
   ];
 
   return (

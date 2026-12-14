@@ -65,7 +65,7 @@ const Contact = () => {
         <div className="space-y-16">
           <div className="space-y-4 text-center">
             <h2 className="text-3xl lg:text-4xl font-bold">
-              <span className="text-primary">05.</span> Get In Touch
+              <span className="text-primary">06.</span> Get In Touch
             </h2>
             <div className="w-20 h-0.5 bg-primary mx-auto" />
             <p className="text-muted-foreground max-w-2xl mx-auto">

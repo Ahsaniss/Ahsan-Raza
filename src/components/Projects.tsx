@@ -58,6 +58,55 @@ const Projects = () => {
       featured: true
     },
     {
+      title: "Performance Pulse (BS Capstone)",
+      description: "Co-developed an employee-performance analytics platform with role-based access, deterministic scoring, LLM-generated insights and audit trails. Graded A (89%).",
+      image: developmentBg,
+      technologies: ["Analytics", "RBAC", "LLM Insights", "Audit Trails"],
+      github: "",
+      featured: false
+    },
+    {
+      title: "RepoMind AI",
+      description: "Gemini-based repository-aware coding assistant integrating GitHub OAuth and repository retrieval for codebase question answering, navigation and preliminary bug/security reviews.",
+      image: aiMlBg,
+      technologies: ["Gemini", "GitHub OAuth", "Retrieval", "Code Review"],
+      github: "",
+      featured: false
+    },
+    {
+      title: "Video-to-Queryable Object Database",
+      description: "YOLO26 tracking pipeline storing object crops, track IDs, confidence, bounding boxes and frame metadata in SQLite for queryable track histories.",
+      image: aiMlBg,
+      technologies: ["YOLO26", "SQLite", "Object Tracking", "Computer Vision"],
+      github: "",
+      live: "https://doi.org/10.5281/zenodo.24756004",
+      featured: false
+    },
+    {
+      title: "OpenCV Image & Motion Analysis",
+      description: "Applied ORB features, homography and image alignment; explored frame differencing and dense optical flow.",
+      image: aiMlBg,
+      technologies: ["OpenCV", "ORB", "Homography", "Optical Flow"],
+      github: "",
+      featured: false
+    },
+    {
+      title: "Feature-Efficient Intrusion Detection",
+      description: "Undergraduate ML study comparing Random Forest, XGBoost and neural approaches on NSL-KDD using PCA, UMAP and autoencoders for feature reduction.",
+      image: aiMlBg,
+      technologies: ["Random Forest", "XGBoost", "PCA", "UMAP", "Autoencoders"],
+      github: "",
+      featured: false
+    },
+    {
+      title: "arXiv Classification & Semantic Recommendation",
+      description: "TF-IDF/MLP classification and Sentence Transformer semantic retrieval over a research-paper corpus.",
+      image: aiMlBg,
+      technologies: ["NLP", "TF-IDF", "MLP", "Sentence Transformers"],
+      github: "",
+      featured: false
+    },
+    {
       title: "Project Management Dashboard",
       description: "Comprehensive project management tool with team collaboration features, time tracking, task assignment, and progress visualization. Built for managing complex software projects.",
       image: developmentBg,

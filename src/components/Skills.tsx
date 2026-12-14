@@ -21,7 +21,7 @@ const Skills = () => {
     {
       title: "Backend & Database",
       icon: <Database className="h-6 w-6" />,
-      skills: ["Node.js", "Express.js", "Python", "C#", "Java", "REST APIs", "GraphQL", "MongoDB", "Firebase", "PostgreSQL"],
+      skills: ["Node.js", "Express.js", "Python", "C#", "Java", "SQL", "REST APIs", "GraphQL", "MongoDB", "Firebase", "PostgreSQL", "SQLite"],
     },
     {
       title: "Mobile Development",
@@ -37,6 +37,16 @@ const Skills = () => {
       title: "DevOps & Tools",
       icon: <Settings className="h-6 w-6" />,
       skills: ["Git", "GitHub", "Docker", "AWS", "Vercel", "Netlify", "CI/CD", "Linux", "VS Code", "Webpack"],
+    },
+    {
+      title: "AI Evaluation & Research",
+      icon: <Brain className="h-6 w-6" />,
+      skills: ["Independent Verifiers", "Test Oracles", "Automated Testing", "Benchmark Validation", "RL Environments", "Failure Analysis"],
+    },
+    {
+      title: "Retrieval & Computer Vision",
+      icon: <Brain className="h-6 w-6" />,
+      skills: ["RAG", "TF-IDF", "Sentence Transformers", "YOLO26", "OpenCV", "Random Forest", "XGBoost", "PCA", "UMAP", "Autoencoders"],
     },
     {
       title: "Project Management",
@@ -58,7 +68,7 @@ const Skills = () => {
           {/* Section Header */}
           <div className="space-y-4 text-center">
             <h2 className="text-3xl lg:text-4xl font-bold">
-              <span className="text-primary">04.</span> Skills & Expertise
+              <span className="text-primary">05.</span> Skills & Expertise
             </h2>
             <div className="w-20 h-0.5 bg-primary mx-auto" />
             <p className="text-muted-foreground max-w-2xl mx-auto">

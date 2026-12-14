@@ -7,6 +7,29 @@ const Experience = () => {
 
   const experiences = [
     {
+      company: "Deaimer",
+      position: "Junior Software Engineer",
+      duration: "Jul 2026 - Present",
+      location: "Remote",
+      description: [
+        "Develop reproducible coding-agent evaluation tasks and reinforcement learning environments with reference solutions and automated checks",
+        "Design independent verifiers and test oracles; investigate benchmark validity, software correctness and agent failure modes",
+        "Document technical findings on software migration, evaluation integrity and reinforcement learning environment design"
+      ],
+      technologies: ["Agent Evaluation", "RL Environments", "Independent Verifiers", "Test Oracles", "Benchmark Validation", "Failure Analysis"]
+    },
+    {
+      company: "Interware (Pvt.) Ltd.",
+      position: "AI Developer Intern",
+      duration: "Feb - Apr 2025",
+      location: "Pakistan",
+      description: [
+        "Integrated AI functionality and external APIs into applications",
+        "Tested backend behaviour and application workflows"
+      ],
+      technologies: ["AI Integration", "External APIs", "Backend Testing"]
+    },
+    {
       company: "Freelance Developer",
       position: "Full-Stack Developer & Project Manager",
       duration: "2022 - Present",
